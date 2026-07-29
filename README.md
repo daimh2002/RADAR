@@ -21,3 +21,24 @@ Label coding:
 - `1`: patient
 
 More details are provided in `data/ADHD/README.md`.
+
+## Repository structure and reproducibility
+
+This public repository corresponds to `RADAR-data`. It exposes only the
+pre-extracted functional connectivity features and diagnostic labels from a
+subset of ADHD sites under `data/ADHD/FC_csv`. These CSV files are provided
+for data inspection and reproducibility support, but they are not consumed
+directly by the current training entry point in `main.py`.
+
+The RADAR training code, environment files, experiment configurations and
+running instructions are maintained in the private `RADAR-code` repository.
+The `splits/` directory, HCP source-domain data, target-disorder data and
+pre-trained model files are not included in this public data repository. They
+are available from the corresponding author upon reasonable request.
+
+The feature files are stored with Git LFS. After cloning this repository, run:
+
+```bash
+git lfs install
+git lfs pull
+```

@@ -40,6 +40,17 @@ Allowed values:
 
 Functional connectivity was computed from time-course data by calculating Pearson correlation coefficients between regions of interest and vectorizing the upper-triangular connectivity matrix. Diagnostic labels were converted to binary labels, where `0` indicates healthy control and all non-zero diagnostic codes indicate patient status.
 
+The ADHD site data are derived from the ADHD-200 Consortium, distributed
+through the International Neuroimaging Data-sharing Initiative (INDI):
+<http://fcon_1000.projects.nitrc.org/indi/adhd200/>.
+
+Please cite the following source when using these data:
+
+> The ADHD-200 Consortium. The ADHD-200 Consortium: A model to advance the
+> translational potential of neuroimaging in clinical neuroscience. *Frontiers
+> in Systems Neuroscience* 6, 62 (2012).
+> https://doi.org/10.3389/fnsys.2012.00062
+
 ## Access and use
 
 These files are provided to support reproducibility of the RADAR study. Users are responsible for complying with the terms of use of the original source datasets and any applicable institutional or ethical requirements.
@@ -47,3 +58,6 @@ These files are provided to support reproducibility of the RADAR study. Users ar
 ## Checksums
 
 SHA-256 checksums are provided in `FC_csv/SHA256SUMS.txt`.
+
+The feature files are stored with Git LFS. After cloning the repository, run
+`git lfs install` followed by `git lfs pull` to retrieve the complete files.
