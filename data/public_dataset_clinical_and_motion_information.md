@@ -164,9 +164,6 @@ releases. Follow each provider's data-use and access requirements.
 
 ## OASIS
 
-- **OASIS-1 clinical assessments:** The
-  [OASIS-1 dataset page](https://sites.wustl.edu/oasisbrains/home/oasis-1/)
-  provides a demographic and clinical spreadsheet with MMSE and CDR measures.
 - **OASIS-3 clinical assessments, medication, and medical history:** Request
   access through the [OASIS project](https://sites.wustl.edu/oasisbrains/).
   After approval, use NITRC-IR to open the special subject
